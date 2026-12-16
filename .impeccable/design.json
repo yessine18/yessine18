@@ -1,22 +1,22 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T14:47:01Z",
+  "generatedAt": "2026-12-16T14:53:52Z",
   "title": "Design System: Yessine Profile README",
   "extensions": {},
   "components": [],
   "narrative": {
-    "northStar": "The Engineering Field Guide",
-    "overview": "The profile uses GitHub's native Markdown rendering as its visual material. A text-first identity and compact anchor index lead into selected project evidence, experience, skills, credentials, and the complete repository archive. Native headings and disclosures create hierarchy without introducing a second design language.\n\nThe reading surface inherits GitHub's active light or dark theme. The only fixed-color visuals are the two remote activity images, kept together at the end of the profile.",
+    "northStar": "The Signal Portfolio",
+    "overview": "The profile turns project evidence into the main event. A custom signal-field header establishes the visual identity, then real project artwork leads into concise descriptions and repository links. GitHub Markdown remains the structural system; images and color carry the expression.\n\nThe palette extends the established navy, cobalt, and cyan activity graphics with violet, coral, and signal yellow. The project images are pinned to a source commit in the author's own portfolio repository.",
     "keyCharacteristics": [
-      "One clear identity and contact row, with direct section navigation.",
-      "Selected project work appears before the full repository index.",
-      "Native Markdown and HTML provide the layout; no custom CSS or decorative badge stack.",
-      "The long repository list is available through semantic disclosures."
+      "A centered identity and full-width signal illustration open the page.",
+      "Three image-led case sections show the helpdesk, charity platform, and TerraNova environmental dashboard.",
+      "Additional project descriptions and repository categories remain available below the featured work.",
+      "GitHub-native headings, paragraphs, links, and disclosures keep the page readable without custom CSS."
     ],
     "rules": [
       {
-        "name": "The Native Surface Rule",
-        "body": "Keep profile text theme-aware. Do not spread the activity images' fixed colors into the rest of the README.",
+        "name": "The Color-Field Rule",
+        "body": "Keep saturation in the signal illustration and project artwork. Leave prose on GitHub's theme-aware surface for contrast and legibility.",
         "section": "colors"
       },
       {
@@ -27,12 +27,13 @@
     ],
     "dos": [
       "Do keep professional claims and link destinations grounded in the existing profile.",
-      "Do keep the project evidence ahead of the long repository archive.",
-      "Do use semantic headings, descriptive links, and meaningful image alternatives."
+      "Do use actual, verified project artwork and meaningful alt text.",
+      "Do keep project evidence ahead of the long repository archive.",
+      "Do keep the headline, descriptions, and links readable in GitHub's native rendering."
     ],
     "donts": [
-      "Don't restore the animated banner or image-badge contact row.",
-      "Don't introduce custom CSS, multi-column tables, or generic card grids.",
+      "Don't turn the project gallery into an indiscriminate badge wall.",
+      "Don't introduce custom CSS, multi-column tables, or invented project mockups.",
       "Don't add external activity widgets or re-enable include_all_commits=true."
     ]
   }

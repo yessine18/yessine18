@@ -1,23 +1,23 @@
 <!--
-THESIS: An engineering field guide replaces badge-first self-promotion with a clear path from profile to evidence and contact.
-OWN-WORLD: GitHub-native typography and link color carry the text; the two deep-navy, cyan-accented activity visuals are confined to their section, with no other card chrome.
-STORY: Readers see the technical focus, verify it in projects and experience, then find skills, repositories, credentials, and contact links.
-FIRST VIEWPORT: Left-aligned name, role line, text links, a compact location line, and a one-line contents index.
-FORM: Single-column engineering field guide; direction 4 of seven, staged as a linear index; direction seed 0ae1d021.
+THESIS: A color-field project portfolio makes working systems the lead, not a badge wall or résumé index.
+OWN-WORLD: Ink navy, cobalt, and cyan signal traces meet violet, coral, and yellow color bars; real project art is the main color field.
+STORY: Meet Yessine, enter the strongest work, then explore experience, skills, credentials, and repositories.
+FIRST VIEWPORT: Centered name and role sit above a full-width signal illustration; contact links follow, with the work gallery starting immediately.
+FORM: Experience-mode portfolio gallery, user-pinned direction; project imagery carries the sequence; seed 2ae89cfa.
 -->
 
-# Yessine Fakhfakh
+<h1 align="center">Yessine Fakhfakh</h1>
 
-**Agentic AI Engineer · Full-Stack Developer · Automation & Machine Learning Builder · Creative Technologist**
+![Abstract signal artwork in navy, cobalt, cyan, violet, coral, and yellow.](assets/profile-signal.svg)
 
-[LinkedIn](https://www.linkedin.com/in/yessine-fakhfakh-470145298/) · [Email](mailto:yessine.fakhfakh@enis.tn) · [Portfolio](https://yessine18.github.io/yessine-portfolio)
+<p align="center"><strong>Agentic AI Engineer · Full-Stack Developer · Automation &amp; Machine Learning Builder · Creative Technologist</strong></p>
+<p align="center">Sfax, Tunisia · National Engineering School of Sfax (ENIS)</p>
+<p align="center"><a href="https://www.linkedin.com/in/yessine-fakhfakh-470145298/">🔗 LinkedIn</a> · <a href="mailto:yessine.fakhfakh@enis.tn">✉️ Email</a> · <a href="https://yessine18.github.io/yessine-portfolio">🌐 Portfolio</a></p>
+<p align="center">English · French (bilingual) · Arabic (native)</p>
 
-Sfax, Tunisia · National Engineering School of Sfax (ENIS)<br>
-English · French (bilingual) · Arabic (native)
+<p align="center"><strong>Explore</strong> · <a href="#selected-work">Work</a> · <a href="#experience">Experience</a> · <a href="#skills">Skills</a> · <a href="#repository-index">Repositories</a> · <a href="#contact">Contact</a></p>
 
-[Profile](#profile) · [Selected work](#selected-work) · [Experience](#experience) · [Background](#background) · [What I build](#what-i-build) · [Skills](#skills) · [Repository index](#repository-index) · [Activity](#activity) · [Highlights](#highlights) · [Contact](#contact)
-
-<sub>Last updated: October 4, 2026</sub>
+<sub>Last updated: December 16, 2026</sub>
 
 ---
 
@@ -46,10 +46,34 @@ I'm a Full-Stack Developer with hands-on experience across multiple stacks (**An
 
 ## Selected work
 
+[![Autonomous Helpdesk Engine project banner.](https://raw.githubusercontent.com/yessine18/yessine-portfolio/94754ae50e4972cd004a76b25ab22ef53925a65e/assets/images/graduation.png)](https://github.com/yessine18/Outlook-TFS-automation)
+
 ### Autonomous Helpdesk Engine (Outlook-to-DevOps Automation)
 My graduation project at Inetum Tunisie: an agentic system that connects Outlook support messages with intelligent analysis and Azure DevOps processes. It automates IT ticket resolution with LangGraph workflows and Graph RAG, secured with Microsoft Entra ID (OAuth 2.0) and RLS-protected PostgreSQL, and integrated with Azure DevOps and Teams webhooks.
 
-`.NET` `C#` `Python` `LangGraph` `Microsoft Graph` `Entra ID` `Azure DevOps` `Neo4j` `PostgreSQL`
+`.NET` `C#` `Python` `LangGraph` `Microsoft Graph` `Entra ID` `Azure DevOps` `Neo4j` `PostgreSQL` · [Open repository](https://github.com/yessine18/Outlook-TFS-automation)
+
+[![Intelligent Charity Actions Platform sign-in and welcome screens.](https://raw.githubusercontent.com/yessine18/yessine-portfolio/94754ae50e4972cd004a76b25ab22ef53925a65e/assets/images/charity-day.png)](https://github.com/yessine18/Hackathon-Inetum)
+
+### Intelligent Charity Actions Platform
+A hackathon project at Inetum Tunisie that lets employees discover and register for solidarity actions aligned with the UN's 17 Sustainable Development Goals, with data models across Neo4j and Supabase.
+
+`Angular` `TypeScript` `FastAPI` `Neo4j` `Supabase` · [Open repository](https://github.com/yessine18/Hackathon-Inetum)
+
+![TerraNova environmental monitoring dashboard with vegetation indices and crop-health indicators.](https://raw.githubusercontent.com/yessine18/yessine-portfolio/94754ae50e4972cd004a76b25ab22ef53925a65e/assets/images/project-2.png)
+
+### TerraNova 2056
+A satellite-imagery and CanSat research project for environmental monitoring.
+
+[Open repository](https://github.com/yessine18/TerraNova-2056)
+
+<details>
+<summary><strong>More selected projects</strong></summary>
+
+### AI-Powered Energy Consumption Prediction Platform
+A full-stack energy forecasting application (ENIS, Dec 2024 – May 2025) with MLOps pipelines for automated model deployment and anomaly detection.
+
+`Django` `React` `MongoDB` `Scikit-learn` `TensorFlow` `MLflow` `Kubeflow`
 
 ### Brain Tumor Multi-Agent System
 A computer-vision and agentic-AI project exploring medical image analysis, explainability, and knowledge-graph context.
@@ -65,16 +89,6 @@ A self-hosted pipeline for extracting structured receipt information from images
 Built for the ZEN GROUP technical test (Sep 2026): a full-stack applicant tracking system using Gemini AI for factual, citation-backed CV parsing, with automated interview scheduling, Google Calendar sync, and feedback SLA alerts through n8n webhooks.
 
 `Next.js 14` `TypeScript` `PostgreSQL` `Prisma` `Google Gemini` `n8n` `Docker`
-
-### Intelligent Charity Actions Platform
-A hackathon project at Inetum Tunisie that lets employees discover and register for solidarity actions aligned with the UN's 17 Sustainable Development Goals, with data models across Neo4j and Supabase.
-
-`Angular` `TypeScript` `FastAPI` `Neo4j` `Supabase`
-
-### AI-Powered Energy Consumption Prediction Platform
-A full-stack energy forecasting application (ENIS, Dec 2024 – May 2025) with MLOps pipelines for automated model deployment and anomaly detection.
-
-`Django` `React` `MongoDB` `Scikit-learn` `TensorFlow` `MLflow` `Kubeflow`
 
 ### Hybrid AI Agent Orchestration Platform
 FastAPI backend services for a workflow automation and orchestration platform, built during my internship at Assistance Plus, with SQL data pipelines and real-time monitoring.
@@ -95,6 +109,8 @@ A test automation suite covering E2E, integration, accessibility, and security t
 A lightweight image-processing utility for applying transparent frames to batches of portrait and landscape JPEG images.
 
 `Python` `Pillow`
+
+</details>
 
 ---
 
@@ -256,6 +272,8 @@ This profile is maintained from my complete public repository portfolio.
 ---
 
 ## Highlights
+
+![Autonomous line-following robot prototype from the existing portfolio.](https://raw.githubusercontent.com/yessine18/yessine-portfolio/94754ae50e4972cd004a76b25ab22ef53925a65e/assets/images/project-8.jpg)
 
 - **TSYP Best Video Award** — 2024
 - **Best IEEE Technical Chapter** — Tunisia Section — 2024

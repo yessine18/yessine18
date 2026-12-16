@@ -6,16 +6,16 @@ related_targets: []
 ---
 
 ## Surface
-GitHub profile README; visitor mode: Read.
+GitHub profile README; visitor mode: Experience.
 
 ## Reader and job
-Assumption from the current profile and request: GitHub profile visitors want to understand the technical focus, review evidence, then explore repositories or make contact. Specific visitor roles are not confirmed.
+Assumption from the existing profile and request: GitHub profile visitors want to see real work quickly, understand the author's technical range, then explore repositories or make contact. Specific visitor roles are not confirmed.
 
 ## Content and constraints
-The existing profile facts and clickable link destinations remain authoritative. Use GitHub-supported Markdown and HTML only; no custom CSS. Keep the activity card on its normal GraphQL contribution count and do not restore the all-commits REST search option. Avoid unnecessary remote visual dependencies.
+The existing profile facts and clickable destinations remain authoritative. Use GitHub-supported Markdown and HTML only; no custom CSS. Keep the activity card on its normal contribution count and do not restore the all-commits search option. Use the author's existing project visuals rather than inventing project screenshots.
 
 ## Direction
-An engineering field guide: left-aligned text-first introduction, compact anchor navigation, selected work before experience, and a single-column route through skills, background, repository disclosures, activity, and contact.
+A broadcast-color portfolio: ink navy, cobalt and cyan establish the existing identity; violet, coral and signal yellow give the work distinct visual beats. An original in-repo signal illustration anchors the hero, then verified project artwork leads three compact case sections before the remaining project notes, experience and repository archive.
 
 ## Memorable moment
-The first screen identifies the professional focus, location, contact links, and the sections that lead to project evidence.
+The first screen pairs a bold identity with a vivid signal field; the next scroll immediately reveals the real helpdesk, charity and environmental-monitoring work.
