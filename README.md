@@ -1,13 +1,15 @@
-# Yessine Fakhfakh</h1>
+# Yessine Fakhfakh
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=21&duration=3000&pause=1200&color=00D9FF&center=true&vCenter=true&width=820&lines=Agentic+AI+Engineer;Full-Stack+Developer;Automation+%26+Machine+Learning+Builder;Creative+Technologist" alt="Typing animation" />
+<p>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=21&duration=3000&pause=1200&color=00D9FF&center=true&vCenter=true&width=820&lines=Agentic+AI+Engineer;Full-Stack+Developer;Automation+%26+Machine+Learning+Builder;Creative+Technologist" alt="Agentic AI Engineer · Full-Stack Developer · Automation and Machine Learning Builder · Creative Technologist" />
+</p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=00D9FF)](https://www.linkedin.com/in/yessine-fakhfakh-470145298/)
 [![Email](https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=00D9FF)](mailto:yessine.fakhfakh@enis.tn)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=readdotcv&logoColor=00D9FF)](https://yessine18.github.io/yessine-portfolio)
 
-> **Last updated:** October 4, 2026
+<p><strong>Last updated:</strong> October 4, 2026</p>
 
 </div>
 
@@ -31,7 +33,7 @@ My current focus includes:
 - End-to-end web products, testing, and developer tooling
 - Graphic design, video editing, and digital creative work
 
-📍 Sfax, Tunisia · 🎓 National Engineering School of Sfax (ENIS)
+📍 Sfax, Tunisia · 🎓 National Engineering School of Sfax (ENIS)<br>
 🗣️ English · French (bilingual) · Arabic (native)
 
 ---
@@ -98,7 +100,8 @@ My current focus includes:
 
 This profile is maintained from my complete public repository portfolio.
 
-### 🤖 AI, Machine Learning & Automation
+<details>
+<summary><strong>🤖 AI, Machine Learning & Automation</strong></summary>
 
 - [**Brain-tumor-Multi-Agent**](https://github.com/yessine18/Brain-tumor-Multi-Agent) — Multi-agent medical AI project combining image classification, knowledge-graph context, and explainability · `Python`
 - [**Outlook-TFS-automation**](https://github.com/yessine18/Outlook-TFS-automation) — Automation for processing Outlook support emails and connecting workflows with Azure DevOps · `C#`
@@ -108,7 +111,9 @@ This profile is maintained from my complete public repository portfolio.
 - [**Motivation-Letter-email-Generator**](https://github.com/yessine18/Motivation-Letter-email-Generator) — Generates personalized motivation letters and emails for final-year project applications · `Python`
 - [**ML-Analyse-de-Churn**](https://github.com/yessine18/ML-Analyse-de-Churn) — Machine-learning churn analysis project with a web interface · `HTML`
 
-### 🌐 Full-Stack & Web Development
+</details>
+<details>
+<summary><strong>🌐 Full-Stack & Web Development</strong></summary>
 
 - [**Angular**](https://github.com/yessine18/Angular) — Frontend repository for an Angular-based application · `TypeScript`
 - [**Spring**](https://github.com/yessine18/Spring) — Backend repository using Java and Spring · `Java`
@@ -119,26 +124,36 @@ This profile is maintained from my complete public repository portfolio.
 - [**yessine-portfolio**](https://github.com/yessine18/yessine-portfolio) — Personal e-portfolio website · `CSS`
 - [**yessine18.github.io**](https://github.com/yessine18/yessine18.github.io) — GitHub Pages website repository
 
-### 🧪 Testing & Developer Practice
+</details>
+<details>
+<summary><strong>🧪 Testing & Developer Practice</strong></summary>
 
 - [**PlayWright-test**](https://github.com/yessine18/PlayWright-test) — Node.js application with Playwright smoke, integration, visual-regression, accessibility, and security tests, automated with GitHub Actions · `JavaScript`
 - [**skills-introduction-to-github**](https://github.com/yessine18/skills-introduction-to-github) — GitHub learning exercises and practice repository
 
-### 🎨 Creative Tools & Interactive Projects
+</details>
+<details>
+<summary><strong>🎨 Creative Tools & Interactive Projects</strong></summary>
 
 - [**creative-portfolio**](https://github.com/yessine18/creative-portfolio) — Graphic design and video-editing freelancing portfolio · `HTML`
 - [**AlbumCraft**](https://github.com/yessine18/AlbumCraft) — Python utility that applies transparent frames to batches of JPEG images based on aspect ratio · `Python`
 - [**flappy_bird**](https://github.com/yessine18/flappy_bird) — Browser game project · `JavaScript`
 - [**countdown**](https://github.com/yessine18/countdown) — Countdown web experience · `HTML`
 
-### 🛰️ Research, IoT & Environmental Projects
+</details>
+<details>
+<summary><strong>🛰️ Research, IoT & Environmental Projects</strong></summary>
 
 - [**TerraNova-2056**](https://github.com/yessine18/TerraNova-2056) — Satellite-imagery and CanSat research project for environmental monitoring
 - [**AESSENIS-terranova**](https://github.com/yessine18/AESSENIS-terranova) — TerraNova-related project repository
 
-### 🗂️ Profile Hub
+</details>
+<details>
+<summary><strong>🗂️ Profile Hub</strong></summary>
 
 - [**yessine18**](https://github.com/yessine18/yessine18) — This profile README and project hub
+
+</details>
 
 ---
 
@@ -224,21 +239,19 @@ A lightweight image-processing utility for applying transparent frames to batche
 
 ---
 
-# <img src="https://img.icons8.com/fluency/48/000000/github.png" width="30"/> GitHub Activity
+## <img src="https://img.icons8.com/fluency/48/000000/github.png" width="30" alt=""/> GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yessine18&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=07111C&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" height="175"/>
+<img src="https://github-readme-stats.vercel.app/api?username=yessine18&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=07111C&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" width="49%" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yessine18&layout=compact&hide_border=true&langs_count=8&bg_color=07111C&title_color=00D9FF&text_color=C9D1D9" width="49%" alt="Top languages"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yessine18&layout=compact&hide_border=true&langs_count=8&bg_color=07111C&title_color=00D9FF&text_color=C9D1D9" height="175"/>
+<br><br>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yessine18&theme=transparent&hide_border=true&background=07111C&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=9AA7B5&dates=687586" width="75%" alt="GitHub contribution streak"/>
 
 <br><br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yessine18&theme=transparent&hide_border=true&background=07111C&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=9AA7B5&dates=687586" />
-
-<br><br>
-
-<img src="https://raw.githubusercontent.com/yessine18/yessine18/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake"/>
+<img src="https://raw.githubusercontent.com/yessine18/yessine18/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake"/>
 
 </div>
 
