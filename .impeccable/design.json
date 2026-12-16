@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T14:47:01Z",
+  "title": "Design System: Yessine Profile README",
+  "extensions": {},
+  "components": [],
+  "narrative": {
+    "northStar": "The Engineering Field Guide",
+    "overview": "The profile uses GitHub's native Markdown rendering as its visual material. A text-first identity and compact anchor index lead into selected project evidence, experience, skills, credentials, and the complete repository archive. Native headings and disclosures create hierarchy without introducing a second design language.\n\nThe reading surface inherits GitHub's active light or dark theme. The only fixed-color visuals are the two remote activity images, kept together at the end of the profile.",
+    "keyCharacteristics": [
+      "One clear identity and contact row, with direct section navigation.",
+      "Selected project work appears before the full repository index.",
+      "Native Markdown and HTML provide the layout; no custom CSS or decorative badge stack.",
+      "The long repository list is available through semantic disclosures."
+    ],
+    "rules": [
+      {
+        "name": "The Native Surface Rule",
+        "body": "Keep profile text theme-aware. Do not spread the activity images' fixed colors into the rest of the README.",
+        "section": "colors"
+      },
+      {
+        "name": "The One H1 Rule",
+        "body": "Keep the profile name as the only top-level heading.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do keep professional claims and link destinations grounded in the existing profile.",
+      "Do keep the project evidence ahead of the long repository archive.",
+      "Do use semantic headings, descriptive links, and meaningful image alternatives."
+    ],
+    "donts": [
+      "Don't restore the animated banner or image-badge contact row.",
+      "Don't introduce custom CSS, multi-column tables, or generic card grids.",
+      "Don't add external activity widgets or re-enable include_all_commits=true."
+    ]
+  }
+}
